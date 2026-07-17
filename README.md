@@ -1,6 +1,6 @@
 # CTXone Release Artifacts
 
-Binary tarballs and install scripts for [CTXone](https://github.com/agentstatelabs/ctxone).
+Binary tarballs and install scripts for CTXone.
 
 This repo is mirrored from GitLab. Releases live on the GitHub Releases page:
 https://github.com/agentstatelabs/ctxone-releases/releases
